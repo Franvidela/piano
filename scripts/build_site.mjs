@@ -15,7 +15,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const repo = path.resolve(here, "..");
 const site = path.join(repo, "site");
 
-const ENTRY = ["index.html", "styles.css", "manifest.webmanifest", "sw.js", "icon.svg"];
+const ENTRY = ["index.html", "styles.css", "data.js", "manifest.webmanifest", "sw.js", "icon.svg"];
 const DIRS = ["js", "icons"];
 
 fs.rmSync(site, { recursive: true, force: true });
